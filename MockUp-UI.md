@@ -9,5 +9,5 @@ Step 1: Generating labels from image using cloud vision api.
 Step 2 : Getting unique labels.
 Labels = [Communication Device, Rectangle, Gadget, Portable Communications Device, Grey, Mobile Phone, Font, Thumb etc]
 
-Step 3 : Getting google images link by combining labels
-![](https://github.com/SeshuVarma/fbvision/blob/main/Screenshots/8.jpeg)
+Step 3 : Final Output
+![](https://github.com/prcsueb/Project1/blob/main/story%20board%20screen%20shot.png)
